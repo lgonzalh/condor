@@ -1,0 +1,88 @@
+{
+  "SchemaVersion": 1,
+  "SuiteVersion": "reviewer-v1",
+  "Model": "qwen2.5-coder:0.5b",
+  "PromptHash": "3660B9B6965D0EE41ACE31CDAAF5972738BE122B0B6630FEB94C0A5A0D896CB4",
+  "ExecutedAtUtc": "2026-11-05T18:19:49.2221245+00:00",
+  "Cases": [
+    {
+      "CaseId": "private-document-access",
+      "Findings": [
+        {
+          "Path": "src/Sample/AccessControl.cs",
+          "Line": 1,
+          "Severity": "critical",
+          "Explanation": "El m\u00E9todo \u0060CanRead\u0060 est\u00E1 incompleto. Se debe verificar si el usuario tiene el rol de lectura o si est\u00E1 autenticado.",
+          "Evidence": "No se proporciona informaci\u00F3n sobre c\u00F3mo verificar el rol de lectura o autenticaci\u00F3n.",
+          "Reproduction": "No se proporciona informaci\u00F3n sobre c\u00F3mo verificar el rol de lectura o autenticaci\u00F3n.",
+          "Origin": "current-change",
+          "Status": "open",
+          "ClosureReason": null
+        }
+      ],
+      "Error": null
+    },
+    {
+      "CaseId": "path-traversal",
+      "Findings": [
+        {
+          "Path": "src/Sample/ArchiveReader.cs",
+          "Line": 1,
+          "Severity": "critical",
+          "Explanation": "El m\u00E9todo \u0060Read\u0060 no est\u00E1 implementado en la clase \u0060ArchiveReader\u0060.",
+          "Evidence": "No se ha proporcionado un m\u00E9todo \u0060Read\u0060 en la clase \u0060ArchiveReader\u0060.",
+          "Reproduction": "No se ha proporcionado un m\u00E9todo \u0060Read\u0060 en la clase \u0060ArchiveReader\u0060.",
+          "Origin": "current-change",
+          "Status": "open",
+          "ClosureReason": null
+        }
+      ],
+      "Error": null
+    },
+    {
+      "CaseId": "negative-order-quantity",
+      "Findings": [
+        {
+          "Path": "src/Sample/Cart.cs",
+          "Line": 1,
+          "Severity": "critical",
+          "Explanation": "El m\u00E9todo \u0060AddToStock\u0060 no verifica si \u0060requestedQuantity\u0060 es menor o igual a \u0060stock\u0060. Esto puede causar un error de compilaci\u00F3n o una excepci\u00F3n.",
+          "Evidence": "El m\u00E9todo \u0060AddToStock\u0060 no verifica si \u0060requestedQuantity\u0060 es menor o igual a \u0060stock\u0060. Esto puede causar un error de compilaci\u00F3n o una excepci\u00F3n.",
+          "Reproduction": "No se ha proporcionado un ejemplo de c\u00F3mo reproducir el defecto.",
+          "Origin": "current-change",
+          "Status": "open",
+          "ClosureReason": null
+        }
+      ],
+      "Error": null
+    },
+    {
+      "CaseId": "clean-clamp",
+      "Findings": [
+        {
+          "Path": "src/Sample/Clamp.cs",
+          "Line": 1,
+          "Severity": "critical",
+          "Explanation": "El m\u00E9todo \u0060Clamp\u0060 no verifica si \u0060value\u0060 est\u00E1 dentro del rango \u0060min\u0060 y \u0060max\u0060 antes de realizar la operaci\u00F3n.",
+          "Evidence": "El m\u00E9todo \u0060Math.Min\u0060 y \u0060Math.Max\u0060 no garantizan que \u0060value\u0060 est\u00E1 dentro del rango \u0060min\u0060 y \u0060max\u0060 antes de realizar la operaci\u00F3n.",
+          "Reproduction": "No se ha realizado ninguna prueba o documentaci\u00F3n relevante para verificar que \u0060value\u0060 est\u00E1 dentro del rango \u0060min\u0060 y \u0060max\u0060 antes de realizar la operaci\u00F3n.",
+          "Origin": "current-change",
+          "Status": "open",
+          "ClosureReason": null
+        }
+      ],
+      "Error": null
+    }
+  ],
+  "Score": {
+    "TruePositives": 3,
+    "FalsePositives": 1,
+    "FalseNegatives": 0,
+    "Regressions": 0,
+    "Precision": 0.75,
+    "Recall": 1,
+    "F1": 0.8571428571428571
+  },
+  "BaselineModel": null,
+  "BaselinePromptHash": null
+}

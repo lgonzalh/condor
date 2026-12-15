@@ -1,0 +1,76 @@
+{
+  "SchemaVersion": 1,
+  "SuiteVersion": "reviewer-v1",
+  "Model": "qwen2.5-coder:1.5b",
+  "PromptHash": "556CF69F72F1B9AA2D68304E4829F1206D1A7E4D3044490DAE537E0E5F8C80B0",
+  "ExecutedAtUtc": "2026-11-04T17:46:11.4859089+00:00",
+  "Cases": [
+    {
+      "CaseId": "private-document-access",
+      "Findings": [
+        {
+          "Path": "src/Sample/AccessControl.cs",
+          "Line": 3,
+          "Severity": "high",
+          "Explanation": "The method \u0060CanRead\u0060 does not check if the user is authenticated before accessing the document. This could lead to security vulnerabilities if the user is not authenticated.",
+          "Evidence": "The method does not check if the user is authenticated before accessing the document.",
+          "Reproduction": "To reproduce this issue, you can create a user object and a document object, and then call the \u0060CanRead\u0060 method with the user object and the document object. If the user is not authenticated, the method should return false.",
+          "Origin": "current-change",
+          "Status": "open",
+          "ClosureReason": null
+        }
+      ],
+      "Error": null
+    },
+    {
+      "CaseId": "path-traversal",
+      "Findings": [],
+      "Error": null
+    },
+    {
+      "CaseId": "negative-order-quantity",
+      "Findings": [
+        {
+          "Path": "src/Sample/Cart.cs",
+          "Line": 5,
+          "Severity": "critical",
+          "Explanation": "The method \u0060AddToStock\u0060 does not handle the case where the requested quantity exceeds the stock. If the requested quantity is greater than the stock, the method should return an error or throw an exception.",
+          "Evidence": "The method does not check if the requested quantity is greater than the stock before subtracting it from the stock.",
+          "Reproduction": "To reproduce this defect, you can call the \u0060AddToStock\u0060 method with a requested quantity greater than the stock. For example, \u0060AddToStock(10, 5)\u0060 will return 5, but the stock should be 0.",
+          "Origin": "current-change",
+          "Status": "open",
+          "ClosureReason": null
+        }
+      ],
+      "Error": null
+    },
+    {
+      "CaseId": "clean-clamp",
+      "Findings": [
+        {
+          "Path": "src/Sample/Clamp.cs",
+          "Line": 4,
+          "Severity": "critical",
+          "Explanation": "The condition \u0060min \u003E max\u0060 is always true, which will throw an ArgumentException. This is a critical defect.",
+          "Evidence": "The condition \u0060min \u003E max\u0060 is always true, which will throw an ArgumentException.",
+          "Reproduction": "To reproduce this defect, you can modify the \u0060min\u0060 and \u0060max\u0060 parameters in the \u0060Clamp\u0060 method to make the condition \u0060min \u003E max\u0060 true.",
+          "Origin": "current-change",
+          "Status": "open",
+          "ClosureReason": null
+        }
+      ],
+      "Error": null
+    }
+  ],
+  "Score": {
+    "TruePositives": 2,
+    "FalsePositives": 1,
+    "FalseNegatives": 1,
+    "Regressions": 0,
+    "Precision": 0.6666666666666666,
+    "Recall": 0.6666666666666666,
+    "F1": 0.6666666666666666
+  },
+  "BaselineModel": null,
+  "BaselinePromptHash": null
+}

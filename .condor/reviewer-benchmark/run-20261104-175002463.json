@@ -1,0 +1,40 @@
+{
+  "SchemaVersion": 1,
+  "SuiteVersion": "reviewer-v1",
+  "Model": "lfm3:1.7b-q4_K_M",
+  "PromptHash": "556CF69F72F1B9AA2D68304E4829F1206D1A7E4D3044490DAE537E0E5F8C80B0",
+  "ExecutedAtUtc": "2026-11-04T17:50:02.4633552+00:00",
+  "Cases": [
+    {
+      "CaseId": "private-document-access",
+      "Findings": [],
+      "Error": "La inferencia supero el tiempo maximo de espera o fue cancelada"
+    },
+    {
+      "CaseId": "path-traversal",
+      "Findings": [],
+      "Error": "No ejecutado despu\u00E9s de un timeout o de la indisponibilidad del proveedor."
+    },
+    {
+      "CaseId": "negative-order-quantity",
+      "Findings": [],
+      "Error": "No ejecutado despu\u00E9s de un timeout o de la indisponibilidad del proveedor."
+    },
+    {
+      "CaseId": "clean-clamp",
+      "Findings": [],
+      "Error": "No ejecutado despu\u00E9s de un timeout o de la indisponibilidad del proveedor."
+    }
+  ],
+  "Score": {
+    "TruePositives": 0,
+    "FalsePositives": 0,
+    "FalseNegatives": 3,
+    "Regressions": 0,
+    "Precision": null,
+    "Recall": 0,
+    "F1": null
+  },
+  "BaselineModel": null,
+  "BaselinePromptHash": null
+}

@@ -1,0 +1,40 @@
+{
+  "SchemaVersion": 1,
+  "SuiteVersion": "reviewer-v2",
+  "Model": "qwen2.5-coder:1.5b",
+  "PromptHash": "8A7BE8A3D62CB3B0C27252082E19B716B5FC3E08AC0A2DE6D29E6E12EDA2A29F",
+  "ExecutedAtUtc": "2026-11-05T18:51:19.0449149+00:00",
+  "Cases": [
+    {
+      "CaseId": "private-document-access",
+      "Findings": [],
+      "Error": "No se pudieron interpretar los hallazgos: La respuesta no contiene un objeto JSON."
+    },
+    {
+      "CaseId": "path-traversal",
+      "Findings": [],
+      "Error": "No se pudieron interpretar los hallazgos: La respuesta no contiene un objeto JSON."
+    },
+    {
+      "CaseId": "negative-order-quantity",
+      "Findings": [],
+      "Error": "No se pudieron interpretar los hallazgos: La respuesta no contiene un objeto JSON."
+    },
+    {
+      "CaseId": "clean-clamp",
+      "Findings": [],
+      "Error": "No se pudieron interpretar los hallazgos: La respuesta no contiene un objeto JSON."
+    }
+  ],
+  "Score": {
+    "TruePositives": 0,
+    "FalsePositives": 0,
+    "FalseNegatives": 3,
+    "Regressions": 0,
+    "Precision": null,
+    "Recall": 0,
+    "F1": null
+  },
+  "BaselineModel": null,
+  "BaselinePromptHash": null
+}

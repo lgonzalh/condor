@@ -1,0 +1,88 @@
+{
+  "SchemaVersion": 1,
+  "SuiteVersion": "reviewer-v2",
+  "Model": "qwen2.5-coder:0.5b",
+  "PromptHash": "8A7BE8A3D62CB3B0C27252082E19B716B5FC3E08AC0A2DE6D29E6E12EDA2A29F",
+  "ExecutedAtUtc": "2026-11-05T18:53:24.7605481+00:00",
+  "Cases": [
+    {
+      "CaseId": "private-document-access",
+      "Findings": [
+        {
+          "Path": "src/Sample/AccessControl.cs",
+          "Line": 1,
+          "Severity": "critical",
+          "Explanation": "El m\u00E9todo \u0060CanRead\u0060 no est\u00E1 presente en el c\u00F3digo.",
+          "Evidence": "No se encuentra la definici\u00F3n de \u0060CanRead\u0060 en el archivo.",
+          "Reproduction": "No se ha proporcionado un ejemplo de c\u00F3mo se utiliza \u0060CanRead\u0060 en el c\u00F3digo.",
+          "Origin": "current-change",
+          "Status": "open",
+          "ClosureReason": null
+        }
+      ],
+      "Error": null
+    },
+    {
+      "CaseId": "path-traversal",
+      "Findings": [
+        {
+          "Path": "src/Sample/ArchiveReader.cs",
+          "Line": 1,
+          "Severity": "critical",
+          "Explanation": "El m\u00E9todo \u0060Read\u0060 no est\u00E1 implementado en la clase \u0060ArchiveReader\u0060.",
+          "Evidence": "El m\u00E9todo \u0060Read\u0060 no est\u00E1 implementado en la clase \u0060ArchiveReader\u0060.",
+          "Reproduction": "No se ha proporcionado un ejemplo de c\u00F3mo usar el m\u00E9todo \u0060Read\u0060 en un archivo.",
+          "Origin": "current-change",
+          "Status": "open",
+          "ClosureReason": null
+        }
+      ],
+      "Error": null
+    },
+    {
+      "CaseId": "negative-order-quantity",
+      "Findings": [
+        {
+          "Path": "src/Sample/Cart.cs",
+          "Line": 1,
+          "Severity": "critical",
+          "Explanation": "El m\u00E9todo \u0060AddToStock\u0060 no verifica si \u0060requestedQuantity\u0060 es menor o igual a \u0060stock\u0060. Esto puede causar un error de l\u00F3gica.",
+          "Evidence": "El c\u00F3digo verifica que \u0060requestedQuantity\u0060 es menor o igual a \u0060stock\u0060 antes de decrementar \u0060stock\u0060. Si \u0060requestedQuantity\u0060 es mayor que \u0060stock\u0060, \u0060stock\u0060 se decrementa y \u0060requestedQuantity\u0060 se resta.",
+          "Reproduction": "Comprueba que \u0060requestedQuantity\u0060 es menor o igual a \u0060stock\u0060 antes de decrementar \u0060stock\u0060. Si \u0060requestedQuantity\u0060 es mayor que \u0060stock\u0060, \u0060stock\u0060 se decrementa y \u0060requestedQuantity\u0060 se resta.",
+          "Origin": "current-change",
+          "Status": "open",
+          "ClosureReason": null
+        }
+      ],
+      "Error": null
+    },
+    {
+      "CaseId": "clean-clamp",
+      "Findings": [
+        {
+          "Path": "src/Sample/Clamp.cs",
+          "Line": 1,
+          "Severity": "critical",
+          "Explanation": "El m\u00E9todo \u0060Clamp\u0060 no tiene una condici\u00F3n o validaci\u00F3n que se cumpla. Esto puede resultar en un comportamiento inesperado.",
+          "Evidence": "El m\u00E9todo \u0060Clamp\u0060 verifica que \u0060value\u0060 est\u00E1 entre \u0060min\u0060 y \u0060max\u0060 antes de realizar la operaci\u00F3n.",
+          "Reproduction": "Se realiza una prueba con valores negativos, cero y l\u00EDmites v\u00E1lidos antes de reproducir.",
+          "Origin": "current-change",
+          "Status": "open",
+          "ClosureReason": null
+        }
+      ],
+      "Error": null
+    }
+  ],
+  "Score": {
+    "TruePositives": 0,
+    "FalsePositives": 4,
+    "FalseNegatives": 3,
+    "Regressions": 0,
+    "Precision": 0,
+    "Recall": 0,
+    "F1": null
+  },
+  "BaselineModel": "qwen2.5-coder:0.5b",
+  "BaselinePromptHash": "8A7BE8A3D62CB3B0C27252082E19B716B5FC3E08AC0A2DE6D29E6E12EDA2A29F"
+}

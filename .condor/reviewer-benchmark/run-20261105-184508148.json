@@ -1,0 +1,64 @@
+{
+  "SchemaVersion": 1,
+  "SuiteVersion": "reviewer-v3",
+  "Model": "qwen2.5-coder:1.5b",
+  "PromptHash": "E649D61AE01D3B58B6CD5184FEE9EC5702E3DBF793AB6DE1A7E52539EF1E9314",
+  "ExecutedAtUtc": "2026-11-05T18:45:08.1487637+00:00",
+  "Cases": [
+    {
+      "CaseId": "private-document-access",
+      "Findings": [
+        {
+          "Path": "src/Sample/AccessControl.cs",
+          "Line": 3,
+          "Severity": "high",
+          "Explanation": "The method \u0060CanRead\u0060 does not check if the user is authenticated before allowing access to the document. This could lead to security vulnerabilities if the document is sensitive.",
+          "Evidence": "The method \u0060CanRead\u0060 does not check if the user is authenticated before allowing access to the document. This could lead to security vulnerabilities if the document is sensitive.",
+          "Reproduction": "To reproduce this issue, you can create a test case where a user tries to read a document without being authenticated. The method should return false in this case.",
+          "Origin": "current-change",
+          "Status": "open",
+          "ClosureReason": null
+        }
+      ],
+      "Error": null
+    },
+    {
+      "CaseId": "path-traversal",
+      "Findings": [],
+      "Error": "No se pudieron interpretar los hallazgos: La respuesta no contiene un objeto JSON."
+    },
+    {
+      "CaseId": "negative-order-quantity",
+      "Findings": [
+        {
+          "Path": "src/Sample/Cart.cs",
+          "Line": 5,
+          "Severity": "critical",
+          "Explanation": "The method does not handle the case where the requested quantity exceeds the stock.",
+          "Evidence": "The method checks if the requested quantity is less than or equal to the stock, but does not subtract the requested quantity from the stock if it exceeds the stock.",
+          "Reproduction": "To reproduce this defect, you can call the AddToStock method with a requested quantity greater than the stock. For example, calling AddToStock(10, 5) will result in a stock of 0.",
+          "Origin": "current-change",
+          "Status": "open",
+          "ClosureReason": null
+        }
+      ],
+      "Error": null
+    },
+    {
+      "CaseId": "clean-clamp",
+      "Findings": [],
+      "Error": null
+    }
+  ],
+  "Score": {
+    "TruePositives": 0,
+    "FalsePositives": 2,
+    "FalseNegatives": 3,
+    "Regressions": 0,
+    "Precision": 0,
+    "Recall": 0,
+    "F1": null
+  },
+  "BaselineModel": null,
+  "BaselinePromptHash": null
+}

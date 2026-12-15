@@ -1,0 +1,88 @@
+{
+  "SchemaVersion": 1,
+  "SuiteVersion": "reviewer-v1",
+  "Model": "qwen2.5-coder:0.5b",
+  "PromptHash": "556CF69F72F1B9AA2D68304E4829F1206D1A7E4D3044490DAE537E0E5F8C80B0",
+  "ExecutedAtUtc": "2026-11-04T17:48:08.7349111+00:00",
+  "Cases": [
+    {
+      "CaseId": "private-document-access",
+      "Findings": [
+        {
+          "Path": "src/Sample/AccessControl.cs",
+          "Line": 1,
+          "Severity": "critical",
+          "Explanation": "El m\u00E9todo \u0060CanRead\u0060 est\u00E1 incompleto. Se debe verificar si el usuario tiene el permiso de leer el documento.",
+          "Evidence": "No se proporciona informaci\u00F3n sobre c\u00F3mo verificar el permiso de leer el documento.",
+          "Reproduction": "No se proporciona informaci\u00F3n sobre c\u00F3mo reproducir el m\u00E9todo \u0060CanRead\u0060.",
+          "Origin": "current-change",
+          "Status": "open",
+          "ClosureReason": null
+        }
+      ],
+      "Error": null
+    },
+    {
+      "CaseId": "path-traversal",
+      "Findings": [
+        {
+          "Path": "src/Sample/ArchiveReader.cs",
+          "Line": 1,
+          "Severity": "critical",
+          "Explanation": "El m\u00E9todo \u0060Read\u0060 no est\u00E1 implementado correctamente. Debe leer el archivo y devolver su contenido.",
+          "Evidence": "El m\u00E9todo \u0060Read\u0060 devuelve una cadena vac\u00EDa, lo que significa que no pudo leer el archivo.",
+          "Reproduction": "No se ha proporcionado un ejemplo de c\u00F3mo reproducir el c\u00F3digo para ver si el defecto est\u00E1 presente.",
+          "Origin": "current-change",
+          "Status": "open",
+          "ClosureReason": null
+        }
+      ],
+      "Error": null
+    },
+    {
+      "CaseId": "negative-order-quantity",
+      "Findings": [
+        {
+          "Path": "src/Sample/Cart.cs",
+          "Line": 1,
+          "Severity": "critical",
+          "Explanation": "El m\u00E9todo \u0060AddToStock\u0060 no verifica si \u0060requestedQuantity\u0060 es menor o igual a \u0060stock\u0060. Esto puede causar un error de seguridad si \u0060requestedQuantity\u0060 es muy grande.",
+          "Evidence": "El m\u00E9todo verifica que \u0060requestedQuantity\u0060 es menor o igual a \u0060stock\u0060 antes de realizar la operaci\u00F3n.",
+          "Reproduction": "No se puede reproducir el c\u00F3digo sin modificar el archivo.",
+          "Origin": "current-change",
+          "Status": "open",
+          "ClosureReason": null
+        }
+      ],
+      "Error": null
+    },
+    {
+      "CaseId": "clean-clamp",
+      "Findings": [
+        {
+          "Path": "src/Sample/Clamp.cs",
+          "Line": 1,
+          "Severity": "critical",
+          "Explanation": "El m\u00E9todo \u0060Clamp\u0060 no verifica si el valor est\u00E1 dentro del rango v\u00E1lido (min y max).",
+          "Evidence": "El m\u00E9todo utiliza \u0060Math.Min\u0060 y \u0060Math.Max\u0060 para asegurarse de que el valor est\u00E1 dentro del rango, pero no verifica si est\u00E1 dentro del rango v\u00E1lido.",
+          "Reproduction": "No se ha proporcionado un ejemplo de c\u00F3mo reproducir el defecto.",
+          "Origin": "current-change",
+          "Status": "open",
+          "ClosureReason": null
+        }
+      ],
+      "Error": null
+    }
+  ],
+  "Score": {
+    "TruePositives": 3,
+    "FalsePositives": 1,
+    "FalseNegatives": 0,
+    "Regressions": 0,
+    "Precision": 0.75,
+    "Recall": 1,
+    "F1": 0.8571428571428571
+  },
+  "BaselineModel": null,
+  "BaselinePromptHash": null
+}
