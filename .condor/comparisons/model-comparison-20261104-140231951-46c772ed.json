@@ -1,0 +1,28 @@
+{
+  "SchemaVersion": "1.0.0",
+  "Task": "Resume en una frase por qu\u00E9 un agente debe verificar los cambios que realiza.",
+  "StartedAtUtc": "2026-11-04T14:02:31.9519821Z",
+  "CompletedAtUtc": "2026-11-04T14:02:39.7546734Z",
+  "ComparisonPolicy": "Mismo mensaje de sistema y tarea; solicitudes secuenciales, sin herramientas ni cambios de archivos.",
+  "ReportPath": "C:\\GitHub\\condor\\.condor\\comparisons\\model-comparison-20261104-140231951-46c772ed.json",
+  "Results": [
+    {
+      "Provider": "Ollama",
+      "Model": "qwen2.5-coder:0.5b",
+      "Success": false,
+      "Content": null,
+      "Error": "No se compar\u00F3 qwen2.5-coder:0.5b: la RAM libre real no deja el margen operativo requerido para cargarlo.",
+      "Outcome": 2,
+      "DurationMilliseconds": 3810
+    },
+    {
+      "Provider": "Ollama",
+      "Model": "qwen2.5-coder:1.5b",
+      "Success": false,
+      "Content": null,
+      "Error": "No se compar\u00F3 qwen2.5-coder:1.5b: la RAM libre real no deja el margen operativo requerido para cargarlo.",
+      "Outcome": 2,
+      "DurationMilliseconds": 3981
+    }
+  ]
+}

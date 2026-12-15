@@ -1,0 +1,28 @@
+{
+  "SchemaVersion": "1.0.0",
+  "Task": "Responde solo el n\u00FAmero de 7 por 8.",
+  "StartedAtUtc": "2026-11-04T18:05:56.0144212Z",
+  "CompletedAtUtc": "2026-11-04T18:06:23.5032874Z",
+  "ComparisonPolicy": "Mismo mensaje de sistema y tarea; solicitudes secuenciales, sin herramientas ni cambios de archivos.",
+  "ReportPath": "C:\\GitHub\\condor\\.condor\\comparisons\\model-comparison-20261104-180556014-e494335d.json",
+  "Results": [
+    {
+      "Provider": "ollama",
+      "Model": "qwen2.5-coder:1.5b",
+      "Success": true,
+      "Content": "56",
+      "Error": null,
+      "Outcome": 0,
+      "DurationMilliseconds": 13974
+    },
+    {
+      "Provider": "ollama",
+      "Model": "qwen2.5-coder:0.5b",
+      "Success": true,
+      "Content": "7",
+      "Error": null,
+      "Outcome": 0,
+      "DurationMilliseconds": 13510
+    }
+  ]
+}
