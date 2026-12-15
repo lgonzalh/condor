@@ -1,0 +1,72 @@
+{
+  "SchemaVersion": "1.0",
+  "RecordedAtUtc": "2026-11-05T03:19:54.4159860Z",
+  "BaseSha": "92c7130ba0f0cc491d78ddacaa4ac8ce3b82213f",
+  "HeadSha": "92c7130ba0f0cc491d78ddacaa4ac8ce3b82213f",
+  "MeasuredAfter": "working-tree",
+  "IncludesWorkingTree": true,
+  "Executable": "dotnet",
+  "Arguments": [
+    "build",
+    "Condor.slnx",
+    "--configuration",
+    "Release",
+    "--no-restore",
+    "--no-incremental",
+    "--verbosity",
+    "quiet"
+  ],
+  "SetupExecutable": "dotnet",
+  "SetupArguments": [
+    "restore",
+    "Condor.slnx",
+    "--verbosity",
+    "quiet"
+  ],
+  "Iterations": 2,
+  "MemoryMetric": "Peak aggregate working set of the foreground process and descendants, sampled every 100ms; shared pages can be counted more than once.",
+  "Summary": [
+    {
+      "Version": "base",
+      "MedianElapsedMilliseconds": 2824.25,
+      "MedianCpuMilliseconds": 3203.13,
+      "MedianPeakWorkingSetBytes": 139939840.0
+    },
+    {
+      "Version": "working-tree",
+      "MedianElapsedMilliseconds": 3194.93,
+      "MedianCpuMilliseconds": 3078.125,
+      "MedianPeakWorkingSetBytes": 140177408.0
+    }
+  ],
+  "Measurements": [
+    {
+      "Version": "base",
+      "Iteration": 1,
+      "ElapsedMilliseconds": 3060.6,
+      "CpuMilliseconds": 3296.88,
+      "PeakWorkingSetBytes": 139411456
+    },
+    {
+      "Version": "working-tree",
+      "Iteration": 1,
+      "ElapsedMilliseconds": 3330.49,
+      "CpuMilliseconds": 3187.5,
+      "PeakWorkingSetBytes": 140189696
+    },
+    {
+      "Version": "working-tree",
+      "Iteration": 2,
+      "ElapsedMilliseconds": 3059.37,
+      "CpuMilliseconds": 2968.75,
+      "PeakWorkingSetBytes": 140165120
+    },
+    {
+      "Version": "base",
+      "Iteration": 2,
+      "ElapsedMilliseconds": 2587.9,
+      "CpuMilliseconds": 3109.38,
+      "PeakWorkingSetBytes": 140468224
+    }
+  ]
+}

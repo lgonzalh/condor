@@ -1,0 +1,121 @@
+{
+  "SchemaVersion": "1.0",
+  "RecordedAtUtc": "2026-11-05T18:07:28.5608867Z",
+  "BaseSha": "1e402a1f8f2b15f74797852e5445b5ecd91411cb",
+  "HeadSha": "c07fcc93755a8f96b16e46608cc5bd8588dc0257",
+  "MeasuredAfter": "HEAD",
+  "IncludesWorkingTree": false,
+  "Executable": "dotnet",
+  "Arguments": [
+    "test",
+    "Tests/Integration/Condor.Infrastructure.Tests/Condor.Infrastructure.Tests.csproj",
+    "--configuration",
+    "Release",
+    "--no-build",
+    "--no-restore",
+    "--filter",
+    "FullyQualifiedName~RunAsync_RevisionPreexistente_NoLaAtribuyeAlCambioDeOtroArchivo",
+    "--verbosity",
+    "quiet"
+  ],
+  "SetupExecutable": "dotnet",
+  "SetupArguments": [
+    "test",
+    "Tests/Integration/Condor.Infrastructure.Tests/Condor.Infrastructure.Tests.csproj",
+    "--configuration",
+    "Release",
+    "--no-restore",
+    "--filter",
+    "FullyQualifiedName~RunAsync_RevisionPreexistente_NoLaAtribuyeAlCambioDeOtroArchivo",
+    "--verbosity",
+    "quiet"
+  ],
+  "Iterations": 5,
+  "MemoryMetric": "Peak aggregate working set of the foreground process and descendants, sampled every 100ms; shared pages can be counted more than once.",
+  "Summary": [
+    {
+      "Version": "base",
+      "MedianElapsedMilliseconds": 521.78,
+      "MedianCpuMilliseconds": 656.25,
+      "MedianPeakWorkingSetBytes": 92692480.0
+    },
+    {
+      "Version": "HEAD",
+      "MedianElapsedMilliseconds": 572.26,
+      "MedianCpuMilliseconds": 609.38,
+      "MedianPeakWorkingSetBytes": 87203840.0
+    }
+  ],
+  "Measurements": [
+    {
+      "Version": "base",
+      "Iteration": 1,
+      "ElapsedMilliseconds": 564.59,
+      "CpuMilliseconds": 750.0,
+      "PeakWorkingSetBytes": 86302720
+    },
+    {
+      "Version": "HEAD",
+      "Iteration": 1,
+      "ElapsedMilliseconds": 572.26,
+      "CpuMilliseconds": 796.88,
+      "PeakWorkingSetBytes": 87203840
+    },
+    {
+      "Version": "HEAD",
+      "Iteration": 2,
+      "ElapsedMilliseconds": 720.43,
+      "CpuMilliseconds": 812.5,
+      "PeakWorkingSetBytes": 86155264
+    },
+    {
+      "Version": "base",
+      "Iteration": 2,
+      "ElapsedMilliseconds": 547.07,
+      "CpuMilliseconds": 609.38,
+      "PeakWorkingSetBytes": 95604736
+    },
+    {
+      "Version": "base",
+      "Iteration": 3,
+      "ElapsedMilliseconds": 495.27,
+      "CpuMilliseconds": 656.25,
+      "PeakWorkingSetBytes": 93032448
+    },
+    {
+      "Version": "HEAD",
+      "Iteration": 3,
+      "ElapsedMilliseconds": 464.42,
+      "CpuMilliseconds": 609.38,
+      "PeakWorkingSetBytes": 91914240
+    },
+    {
+      "Version": "HEAD",
+      "Iteration": 4,
+      "ElapsedMilliseconds": 481.69,
+      "CpuMilliseconds": 578.12,
+      "PeakWorkingSetBytes": 86749184
+    },
+    {
+      "Version": "base",
+      "Iteration": 4,
+      "ElapsedMilliseconds": 488.98,
+      "CpuMilliseconds": 656.25,
+      "PeakWorkingSetBytes": 91418624
+    },
+    {
+      "Version": "base",
+      "Iteration": 5,
+      "ElapsedMilliseconds": 521.78,
+      "CpuMilliseconds": 640.62,
+      "PeakWorkingSetBytes": 92692480
+    },
+    {
+      "Version": "HEAD",
+      "Iteration": 5,
+      "ElapsedMilliseconds": 573.66,
+      "CpuMilliseconds": 593.75,
+      "PeakWorkingSetBytes": 95215616
+    }
+  ]
+}

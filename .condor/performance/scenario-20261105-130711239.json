@@ -1,0 +1,79 @@
+{
+  "SchemaVersion": "1.0",
+  "RecordedAtUtc": "2026-11-05T18:07:11.2431602Z",
+  "BaseSha": "1e402a1f8f2b15f74797852e5445b5ecd91411cb",
+  "HeadSha": "c07fcc93755a8f96b16e46608cc5bd8588dc0257",
+  "MeasuredAfter": "HEAD",
+  "IncludesWorkingTree": false,
+  "Executable": "dotnet",
+  "Arguments": [
+    "test",
+    "Tests/Integration/Condor.Infrastructure.Tests/Condor.Infrastructure.Tests.csproj",
+    "--configuration",
+    "Release",
+    "--no-build",
+    "--no-restore",
+    "--filter",
+    "FullyQualifiedName~RunAsync_RevisionPreexistente_NoLaAtribuyeAlCambioDeOtroArchivo",
+    "--verbosity",
+    "quiet"
+  ],
+  "SetupExecutable": "dotnet",
+  "SetupArguments": [
+    "test",
+    "Tests/Integration/Condor.Infrastructure.Tests/Condor.Infrastructure.Tests.csproj",
+    "--configuration",
+    "Release",
+    "--no-restore",
+    "--filter",
+    "FullyQualifiedName~RunAsync_RevisionPreexistente_NoLaAtribuyeAlCambioDeOtroArchivo",
+    "--verbosity",
+    "quiet"
+  ],
+  "Iterations": 2,
+  "MemoryMetric": "Peak aggregate working set of the foreground process and descendants, sampled every 100ms; shared pages can be counted more than once.",
+  "Summary": [
+    {
+      "Version": "base",
+      "MedianElapsedMilliseconds": 588.685,
+      "MedianCpuMilliseconds": 695.315,
+      "MedianPeakWorkingSetBytes": 86743040.0
+    },
+    {
+      "Version": "HEAD",
+      "MedianElapsedMilliseconds": 633.145,
+      "MedianCpuMilliseconds": 804.685,
+      "MedianPeakWorkingSetBytes": 89851904.0
+    }
+  ],
+  "Measurements": [
+    {
+      "Version": "base",
+      "Iteration": 1,
+      "ElapsedMilliseconds": 685.39,
+      "CpuMilliseconds": 734.38,
+      "PeakWorkingSetBytes": 82644992
+    },
+    {
+      "Version": "HEAD",
+      "Iteration": 1,
+      "ElapsedMilliseconds": 701.97,
+      "CpuMilliseconds": 906.25,
+      "PeakWorkingSetBytes": 92741632
+    },
+    {
+      "Version": "HEAD",
+      "Iteration": 2,
+      "ElapsedMilliseconds": 564.32,
+      "CpuMilliseconds": 703.12,
+      "PeakWorkingSetBytes": 86962176
+    },
+    {
+      "Version": "base",
+      "Iteration": 2,
+      "ElapsedMilliseconds": 491.98,
+      "CpuMilliseconds": 656.25,
+      "PeakWorkingSetBytes": 90841088
+    }
+  ]
+}

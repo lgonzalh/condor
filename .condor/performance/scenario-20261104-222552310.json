@@ -1,0 +1,110 @@
+{
+  "SchemaVersion": "1.0",
+  "RecordedAtUtc": "2026-11-05T03:25:52.3115881Z",
+  "BaseSha": "92c7130ba0f0cc491d78ddacaa4ac8ce3b82213f",
+  "HeadSha": "92c7130ba0f0cc491d78ddacaa4ac8ce3b82213f",
+  "MeasuredAfter": "working-tree",
+  "IncludesWorkingTree": true,
+  "Executable": "dotnet",
+  "Arguments": [
+    "Src/Condor.Cli/bin/Release/net10.0/condor.dll",
+    "--help"
+  ],
+  "SetupExecutable": "dotnet",
+  "SetupArguments": [
+    "build",
+    "Condor.slnx",
+    "--configuration",
+    "Release",
+    "--verbosity",
+    "quiet"
+  ],
+  "Iterations": 5,
+  "MemoryMetric": "Peak aggregate working set of the foreground process and descendants, sampled every 100ms; shared pages can be counted more than once.",
+  "Summary": [
+    {
+      "Version": "base",
+      "MedianElapsedMilliseconds": 65.19,
+      "MedianCpuMilliseconds": 46.88,
+      "MedianPeakWorkingSetBytes": 0.0
+    },
+    {
+      "Version": "working-tree",
+      "MedianElapsedMilliseconds": 63.14,
+      "MedianCpuMilliseconds": 46.88,
+      "MedianPeakWorkingSetBytes": 0.0
+    }
+  ],
+  "Measurements": [
+    {
+      "Version": "base",
+      "Iteration": 1,
+      "ElapsedMilliseconds": 65.64,
+      "CpuMilliseconds": 78.12,
+      "PeakWorkingSetBytes": 0
+    },
+    {
+      "Version": "working-tree",
+      "Iteration": 1,
+      "ElapsedMilliseconds": 67.69,
+      "CpuMilliseconds": 62.5,
+      "PeakWorkingSetBytes": 0
+    },
+    {
+      "Version": "working-tree",
+      "Iteration": 2,
+      "ElapsedMilliseconds": 59.09,
+      "CpuMilliseconds": 46.88,
+      "PeakWorkingSetBytes": 0
+    },
+    {
+      "Version": "base",
+      "Iteration": 2,
+      "ElapsedMilliseconds": 62.96,
+      "CpuMilliseconds": 46.88,
+      "PeakWorkingSetBytes": 0
+    },
+    {
+      "Version": "base",
+      "Iteration": 3,
+      "ElapsedMilliseconds": 65.38,
+      "CpuMilliseconds": 46.88,
+      "PeakWorkingSetBytes": 0
+    },
+    {
+      "Version": "working-tree",
+      "Iteration": 3,
+      "ElapsedMilliseconds": 63.74,
+      "CpuMilliseconds": 31.25,
+      "PeakWorkingSetBytes": 0
+    },
+    {
+      "Version": "working-tree",
+      "Iteration": 4,
+      "ElapsedMilliseconds": 58.64,
+      "CpuMilliseconds": 46.88,
+      "PeakWorkingSetBytes": 0
+    },
+    {
+      "Version": "base",
+      "Iteration": 4,
+      "ElapsedMilliseconds": 60.72,
+      "CpuMilliseconds": 46.88,
+      "PeakWorkingSetBytes": 0
+    },
+    {
+      "Version": "base",
+      "Iteration": 5,
+      "ElapsedMilliseconds": 65.19,
+      "CpuMilliseconds": 46.88,
+      "PeakWorkingSetBytes": 0
+    },
+    {
+      "Version": "working-tree",
+      "Iteration": 5,
+      "ElapsedMilliseconds": 63.14,
+      "CpuMilliseconds": 62.5,
+      "PeakWorkingSetBytes": 0
+    }
+  ]
+}
